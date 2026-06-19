@@ -1,0 +1,24 @@
+body{
+    background-color: beige;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 20px;
+    text-align: center;
+}
+
+.conteiner{
+    padding: 20px;
+    background-color: rgb(218, 218, 187);
+    border-radius: 8px;
+}
+
+.btn{
+    background-color: rgb(146, 151, 151);
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+#erro{
+    color: red;
+}
